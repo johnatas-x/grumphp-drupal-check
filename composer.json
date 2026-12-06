@@ -1,28 +1,47 @@
 {
     "name": "johnatas-x/grumphp-drupal-check",
-    "description": "Execute drupal check in a grumphp task.",
+    "description": "GrumPHP task running drupal-check to find deprecated Drupal code and bugs via static analysis.",
     "type": "library",
-    "homepage": "https://github.com/johnatas-x/grumphp-drupal-check",
-    "require": {
-        "phpro/grumphp": "2.27.2",
-        "mglaman/drupal-check": "1.5.0"
-    },
+    "keywords": [
+        "grumphp",
+        "grumphp-extension",
+        "grumphp-task",
+        "drupal",
+        "drupal-check",
+        "deprecation"
+    ],
     "authors": [
+        {
+            "name": "Sady Sierralta Olivares",
+            "role": "Original author (Metadrop)"
+        },
+        {
+            "name": "Omar Mohamad - El Hassan Lopesino",
+            "role": "Original author (Metadrop)"
+        },
         {
             "name": "Johnatas",
             "role": "Maintainer"
         }
     ],
+    "homepage": "https://github.com/johnatas-x/grumphp-drupal-check",
     "support": {
         "issues": "https://github.com/johnatas-x/grumphp-drupal-check/issues",
         "source": "https://github.com/johnatas-x/grumphp-drupal-check"
     },
+    "require": {
+        "mglaman/drupal-check": "^1.5",
+        "phpro/grumphp": "~2.27.0"
+    },
     "autoload": {
-        "psr-4": {"GrumphpDrupalCheck\\": "src/"}
+        "psr-4": {
+            "GrumphpDrupalCheck\\": "src/"
+        }
     },
     "config": {
         "allow-plugins": {
-            "phpro/grumphp": true
-        }
+            "phpro/grumphp": false
+        },
+        "sort-packages": true
     }
 }

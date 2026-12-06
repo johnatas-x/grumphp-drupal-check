@@ -2,9 +2,30 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    ":assignee(arg0)",
-    ":reviewer(arg0)"
+    ":assignee(johnatas-x)",
+    ":reviewer(johnatas-x)"
   ],
-  "assignees": ["johnatas-x"],
-  "prHourlyLimit": 3
+  "prHourlyLimit": 3,
+  "minimumReleaseAge": "2 days",
+  "rangeStrategy": "replace",
+  "automerge": true,
+  "automergeType": "pr",
+  "platformAutomerge": true,
+  "packageRules": [
+    {
+      "description": "A new GrumPHP minor version needs a new x.y.0 release of this extension (see README).",
+      "matchPackageNames": [
+        "phpro/grumphp"
+      ],
+      "addLabels": [
+        "release-needed"
+      ]
+    },
+    {
+      "groupName": "GitHub Actions",
+      "matchManagers": [
+        "github-actions"
+      ]
+    }
+  ]
 }

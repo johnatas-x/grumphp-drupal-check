@@ -7,16 +7,15 @@ namespace GrumphpDrupalCheck;
 use GrumPHP\Extension\ExtensionInterface;
 
 /**
- * Load extensions for grumphp.
+ * Registers the drupal_check task in GrumPHP.
  */
 class ExtensionLoader implements ExtensionInterface
 {
-  /**
-   * @return iterable
-   */
-  public function imports(): iterable
+    /**
+     * @return iterable<string>
+     */
+    public function imports(): iterable
     {
-      yield __DIR__ . '/../Services.yaml';
+        yield __DIR__ . '/../Services.yaml';
     }
-
 }

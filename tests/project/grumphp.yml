@@ -1,0 +1,9 @@
+grumphp:
+  ascii: ~
+  hide_circumvention_tip: true
+  extensions:
+    - GrumphpDrupalCheck\ExtensionLoader
+  tasks:
+    drupal_check:
+      memory_limit: '-1'
+      deprecations: true

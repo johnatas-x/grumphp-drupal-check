@@ -1,0 +1,10 @@
+# Only track the test configuration and the custom code.
+/*
+!/.gitignore
+!/composer.json
+!/grumphp.yml
+!/web/
+/web/*
+!/web/modules/
+/web/modules/*
+!/web/modules/custom/
