@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/johnatas-x/grumphp-drupal-check/actions/workflows/ci.yml/badge.svg)](https://github.com/johnatas-x/grumphp-drupal-check/actions/workflows/ci.yml)
 [![Packagist](https://img.shields.io/packagist/v/johnatas-x/grumphp-drupal-check)](https://packagist.org/packages/johnatas-x/grumphp-drupal-check)
+[![License](https://img.shields.io/packagist/l/johnatas-x/grumphp-drupal-check)](LICENSE)
 
 A [GrumPHP](https://github.com/phpro/grumphp) task running [drupal-check](https://github.com/mglaman/drupal-check) on your changed files: it fails when your Drupal code uses **deprecated APIs** (and optionally reports analysis and style issues).
 
@@ -70,4 +71,4 @@ The task checks the changed `php`, `inc`, `module`, `install`, `profile` and `th
 
 ## License
 
-Based on [Metadrop/grumphp-drupal-check](https://github.com/Metadrop/grumphp-drupal-check). No license has been published yet.
+MIT, see [LICENSE](LICENSE). Originally forked from [Metadrop/grumphp-drupal-check](https://github.com/Metadrop/grumphp-drupal-check); the code has since been rewritten.

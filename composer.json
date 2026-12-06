@@ -1,6 +1,7 @@
 {
     "name": "johnatas-x/grumphp-drupal-check",
     "description": "GrumPHP task running drupal-check to find deprecated Drupal code and bugs via static analysis.",
+    "license": "MIT",
     "type": "library",
     "keywords": [
         "grumphp",
@@ -11,14 +12,6 @@
         "deprecation"
     ],
     "authors": [
-        {
-            "name": "Sady Sierralta Olivares",
-            "role": "Original author (Metadrop)"
-        },
-        {
-            "name": "Omar Mohamad - El Hassan Lopesino",
-            "role": "Original author (Metadrop)"
-        },
         {
             "name": "Johnatas",
             "role": "Maintainer"

@@ -5,4 +5,4 @@ services:
       - '@process_builder'
       - '@formatter.raw_process'
     tags:
-      - {name: grumphp.task, task: drupal_check}
+      - { name: grumphp.task, task: drupal_check }
